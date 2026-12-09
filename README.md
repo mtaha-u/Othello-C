@@ -46,3 +46,12 @@ Othello-C/
 **Mohammadtaha Shariati**
 
 Computer Science Student | C Programmer
+
+
+## Screenshots
+
+### Main Menu
+![Main Menu](screenshots/menu.png)
+
+### Gameplay
+![Gameplay](screenshots/gameplay.png)
